@@ -2,6 +2,8 @@
 
 Plan a study session, limit distracting apps, and review your progress on Android and Mac. Start locally without an account.
 
+[Website](https://priyanshu706.github.io/Study-Focus-Releases/) · [Privacy policy](https://priyanshu706.github.io/Study-Focus-Releases/privacy.html) · [Delete account](https://priyanshu706.github.io/Study-Focus-Releases/delete-account.html) · [Support](https://priyanshu706.github.io/Study-Focus-Releases/support.html) · [Community rules](https://priyanshu706.github.io/Study-Focus-Releases/community.html)
+
 ## Download Study Focus 1.4.4
 
 | Platform | Installer | Requirements |
@@ -13,7 +15,7 @@ Plan a study session, limit distracting apps, and review your progress on Androi
 
 ## Installation
 
-**Android** — Open the APK from Downloads and follow Android’s installation prompts. If you already have a differently signed copy, Android may reject the update. Back up your local data before changing builds. This GitHub build uses its own certificate. Google sign-in may be unavailable until that certificate is registered.
+**Android** — Open the APK from Downloads and follow Android’s installation prompts. If you already have a differently signed copy, Android may reject the update. Back up your local data before changing builds. This GitHub build uses its own certificate. Google sign-in is configured for this GitHub build.
 
 **Mac** — Open the DMG, drag **Study Focus** to **Applications**, then eject the disk image. Launch the app from Applications. This build is ad hoc signed and has no Apple notarization. macOS may block it. Check the download against the published checksum and review [Apple’s guidance for apps outside the App Store](https://support.apple.com/en-us/102445) before proceeding.
 
